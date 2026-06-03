@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Session Switchboard</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <h1>Sessions</h1>
+          <p id="summary">Loading...</p>
+        </div>
+        <div class="top-actions">
+          <button id="open-sessions-page" class="icon-button" title="Open sessions page" type="button">S</button>
+          <button id="proxy-check" class="icon-button" title="Proxy checker" type="button">P</button>
+          <button id="refresh" class="icon-button" title="Refresh sessions" type="button">↻</button>
+        </div>
+      </header>
+
+      <form id="create-form" class="create-form">
+        <input id="session-name" name="name" autocomplete="off" maxlength="28" placeholder="New session name">
+        <select id="session-mode" name="mode" title="Session mode">
+          <option value="isolated">Isolated</option>
+          <option value="shared">Shared</option>
+        </select>
+        <label class="seed-option" title="Copy Google cookies from the normal Firefox session into the new isolated session">
+          <input id="seed-google" type="checkbox">
+          <span>Seed Google</span>
+        </label>
+        <button type="submit">New + switch</button>
+      </form>
+
+      <form id="open-form" class="open-form">
+        <input id="open-url" name="url" autocomplete="off" placeholder="URL or search">
+      </form>
+
+      <section id="sessions" class="sessions" aria-live="polite"></section>
+
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

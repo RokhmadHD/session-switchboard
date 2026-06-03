@@ -1,0 +1,190 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: Canvas;
+  color: CanvasText;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.page {
+  display: grid;
+  gap: 14px;
+  margin: 0 auto;
+  max-width: 1180px;
+  padding: 18px;
+}
+
+.header {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+h1 {
+  font-size: 22px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+#summary,
+.status {
+  color: color-mix(in srgb, CanvasText 68%, Canvas);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.header-actions,
+.controls {
+  display: flex;
+  gap: 8px;
+}
+
+.controls {
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.assignments {
+  border: 1px solid color-mix(in srgb, CanvasText 12%, Canvas);
+  border-radius: 8px;
+  color: color-mix(in srgb, CanvasText 72%, Canvas);
+  display: grid;
+  font-size: 12px;
+  gap: 6px;
+  padding: 10px;
+}
+
+.assignment-row {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  min-width: 0;
+}
+
+.assignment-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+input,
+select,
+button {
+  border: 1px solid color-mix(in srgb, CanvasText 20%, Canvas);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+#search {
+  min-width: min(360px, 100%);
+}
+
+#limit {
+  width: 92px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  background: color-mix(in srgb, Highlight 12%, Canvas);
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.table-wrap {
+  border: 1px solid color-mix(in srgb, CanvasText 12%, Canvas);
+  border-radius: 8px;
+  overflow: auto;
+}
+
+table {
+  border-collapse: collapse;
+  min-width: 920px;
+  width: 100%;
+}
+
+th,
+td {
+  border-bottom: 1px solid color-mix(in srgb, CanvasText 10%, Canvas);
+  padding: 9px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background: color-mix(in srgb, CanvasText 5%, Canvas);
+  color: color-mix(in srgb, CanvasText 70%, Canvas);
+  font-size: 12px;
+  font-weight: 650;
+  position: sticky;
+  top: 0;
+}
+
+td {
+  font-size: 13px;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.muted {
+  color: color-mix(in srgb, CanvasText 58%, Canvas);
+}
+
+.row-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.badge {
+  border-radius: 999px;
+  display: inline-flex;
+  font-size: 12px;
+  font-weight: 650;
+  padding: 3px 8px;
+}
+
+.badge-live {
+  background: color-mix(in srgb, #16a34a 16%, Canvas);
+  color: #15803d;
+}
+
+.badge-dead {
+  background: color-mix(in srgb, #dc2626 14%, Canvas);
+  color: #b42318;
+}
+
+.badge-testing {
+  background: color-mix(in srgb, Highlight 16%, Canvas);
+  color: Highlight;
+}
+
+.badge-untested {
+  background: color-mix(in srgb, CanvasText 8%, Canvas);
+  color: color-mix(in srgb, CanvasText 68%, Canvas);
+}

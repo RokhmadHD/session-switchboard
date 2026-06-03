@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Session Switchboard",
+  "version": "0.1.0",
+  "description": "Manage isolated Firefox sessions with native container tabs.",
+  "permissions": [
+    "contextualIdentities",
+    "cookies",
+    "proxy",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "src/background.js"
+    ]
+  },
+  "action": {
+    "default_title": "Session Switchboard",
+    "default_popup": "src/popup.html"
+  },
+  "options_ui": {
+    "page": "src/proxy.html",
+    "open_in_tab": true
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "session-switchboard@local.dev",
+      "strict_min_version": "109.0"
+    }
+  }
+}

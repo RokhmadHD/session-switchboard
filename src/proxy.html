@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Proxy Check</title>
+    <link rel="stylesheet" href="proxy.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <div>
+          <h1>Proxy Check</h1>
+          <p id="summary">Loading proxy list...</p>
+        </div>
+        <div class="header-actions">
+          <button id="clear-tab-proxy" type="button">Clear last tab</button>
+          <button id="clear-all-proxies" type="button">Clear all tabs</button>
+          <button id="reload" type="button">Reload</button>
+          <button id="test-first" type="button">Test first 20</button>
+        </div>
+      </header>
+
+      <section class="controls">
+        <input id="search" type="search" placeholder="Search IP, country, ISP">
+        <select id="type">
+          <option value="">All types</option>
+          <option value="http">HTTP</option>
+          <option value="https">HTTPS</option>
+          <option value="socks4">SOCKS4</option>
+          <option value="socks5">SOCKS5</option>
+        </select>
+        <select id="status-filter">
+          <option value="">Any status</option>
+          <option value="untested">Untested</option>
+          <option value="live">Live</option>
+          <option value="dead">Dead</option>
+        </select>
+        <input id="limit" type="number" min="10" max="300" step="10" value="100" title="Visible limit">
+      </section>
+
+      <section id="assignments" class="assignments"></section>
+
+      <section class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Proxy</th>
+              <th>Type</th>
+              <th>Location</th>
+              <th>ISP</th>
+              <th>Status</th>
+              <th>Latency</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </section>
+
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script src="proxy.js"></script>
+  </body>
+</html>
